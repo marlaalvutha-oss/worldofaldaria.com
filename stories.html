@@ -201,169 +201,67 @@
       letter-spacing: 2px;
     }
 
-    .adult-notice a {
-      color: #8bc7e8;
-      text-underline-offset: 4px;
+    /* STORY LIBRARY */
+    .story-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 32px;
+      align-items: stretch;
     }
-
-    .adult-notice a:hover { color: #fff; }
-
-    .cover-frame a {
-      display: block;
-      cursor: pointer;
+    .story {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      min-width: 0;
     }
-
+    .story h2 {
+      color: #e2c46c;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      font-size: clamp(18px, 2vw, 25px);
+      min-height: 3em;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 16px;
+    }
     .cover-frame {
+      display: flex;
+      width: 100%;
+      max-width: 340px;
+      aspect-ratio: 2 / 3;
+      padding: 4px;
+      border: 1px solid rgba(218,181,84,.65);
+      background: linear-gradient(145deg, rgba(218,181,84,.28), rgba(31,137,187,.18));
+      box-shadow: 0 12px 35px rgba(0,0,0,.55), 0 0 25px rgba(57,149,210,.12);
       transition: transform .25s, box-shadow .25s;
+      text-decoration: none;
     }
-
     .cover-frame:hover {
       transform: translateY(-4px);
       box-shadow: 0 16px 40px rgba(0,0,0,.65), 0 0 28px rgba(57,149,210,.32);
     }
-
-    .read-hint {
-      color: #8bc7e8;
-      font-size: 13px;
-      letter-spacing: 1px;
-      margin: -12px auto 20px;
+    .cover-frame img { width: 100%; height: 100%; object-fit: contain; display: block; }
+    .cover-placeholder {
+      width: 100%; display: grid; place-content: center; padding: 20px;
+      color: #e2c46c; background: #090d20; letter-spacing: 2px;
     }
-
-
-    /* HALLOWEEN STORY CONTEST */
-    .contest {
-      max-width: 850px;
-      margin: 0 auto 55px;
-      text-align: center;
-    }
-    .contest-poster {
-      display: block;
-      width: min(100%, 480px);
-      margin: 0 auto 30px;
-      border: 1px solid rgba(218,181,84,.65);
-      padding: 4px;
-      background: linear-gradient(145deg, rgba(218,181,84,.28), rgba(31,137,187,.18));
-      box-shadow: 0 12px 35px rgba(0,0,0,.55), 0 0 25px rgba(57,149,210,.12);
-      transition: transform .25s, box-shadow .25s;
-    }
-    .contest-poster:hover {
-      transform: translateY(-4px);
-      box-shadow: 0 16px 40px rgba(0,0,0,.65), 0 0 28px rgba(57,149,210,.32);
-    }
-    .contest-poster img { display: block; width: 100%; height: auto; }
-    .contest h2 {
-      color: #e2c46c;
-      text-transform: uppercase;
-      letter-spacing: 3px;
-      font-size: clamp(22px, 3.5vw, 32px);
-      margin-bottom: 16px;
-    }
-    .contest p {
-      color: #cfc6b3;
-      font-size: 16px;
-      line-height: 1.75;
-      margin: 0 auto 15px;
-      max-width: 740px;
-    }
-    .contest .contest-date { color: #e2c46c; font-weight: bold; }
-    .contest .contest-hint { color: #8bc7e8; font-size: 13px; letter-spacing: 1px; }
-
-    /* STORY GRID */
-    .story-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 45px;
-      align-items: start;
-    }
-
-    .story {
-      text-align: center;
-    }
-
-    .cover-frame {
-      width: min(100%, 430px);
-      margin: 0 auto 25px;
-      padding: 4px;
-      border: 1px solid rgba(218, 181, 84, .65);
-      background: linear-gradient(
-        145deg,
-        rgba(218,181,84,.28),
-        rgba(31,137,187,.18),
-        rgba(218,181,84,.15)
-      );
-      box-shadow:
-        0 12px 35px rgba(0,0,0,.55),
-        0 0 25px rgba(57,149,210,.12);
-    }
-
-    .cover-frame img {
-      width: 100%;
-      height: auto;
-      display: block;
-    }
-
-    .story h2 {
-      color: #e2c46c;
-      text-transform: uppercase;
-      letter-spacing: 3px;
-      font-size: 27px;
-      margin-bottom: 8px;
-    }
-
-    .story-type {
-      color: #8bc7e8;
-      text-transform: uppercase;
-      letter-spacing: 3px;
-      font-size: 12px;
-      margin-bottom: 20px;
-    }
-
-    .story-text {
-      max-width: 480px;
-      margin: 0 auto 25px;
-      color: #cfc6b3;
-      line-height: 1.65;
-      font-size: 16px;
-    }
-
-    /* DOWNLOAD AREA */
-    .extras {
-      width: min(100%, 480px);
-      margin: 25px auto 0;
-      padding: 22px 18px;
-      border-top: 1px solid rgba(211,177,84,.45);
-      border-bottom: 1px solid rgba(211,177,84,.45);
-      background: rgba(0,0,0,.18);
-    }
-
-    .extras h3 {
-      color: #d7b65d;
-      text-transform: uppercase;
-      letter-spacing: 3px;
-      font-size: 15px;
-      margin-bottom: 16px;
-    }
-
     .button {
       display: block;
-      width: 100%;
-      margin: 10px auto;
-      padding: 12px 14px;
+      width: min(100%, 340px);
+      margin: 20px auto 0;
+      padding: 14px;
       color: #e7d39a;
       text-decoration: none;
       text-transform: uppercase;
       letter-spacing: 2px;
       font-size: 12px;
       border: 1px solid rgba(215,182,93,.55);
-      background: linear-gradient(
-        90deg,
-        rgba(15,41,68,.72),
-        rgba(47,19,65,.72)
-      );
+      background: linear-gradient(90deg, rgba(15,41,68,.72), rgba(47,19,65,.72));
       transition: .25s;
     }
-
-    .button:hover {
+    .button:hover, .button:focus-visible {
       color: white;
       border-color: #58bce8;
       box-shadow: 0 0 15px rgba(57,166,219,.3);
@@ -383,8 +281,8 @@
 
     @media (max-width: 800px) {
       .story-grid {
-        grid-template-columns: 1fr;
-        gap: 65px;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 32px;
       }
 
       nav {
@@ -395,6 +293,10 @@
       h1 {
         letter-spacing: 4px;
       }
+    }
+    @media (max-width: 520px) {
+      .story-grid { grid-template-columns: 1fr; gap: 38px; }
+      .story h2 { min-height: 0; }
     }
   </style>
 </head>
@@ -424,7 +326,7 @@
 
     <div class="divider"></div>
 
-    <h1>Stories</h1>
+    <h1>Tales from Aldaria</h1>
 
     <p class="intro">
       Tales from beyond the main story of Aldaria.
@@ -434,111 +336,34 @@
 
     <aside class="adult-notice" aria-label="Adult content notice">
       <p><strong>18+ | Adult Content</strong></p>
-      <p>These stories contain sexually explicit material intended for adults only.
-      Clicking a story cover takes you to Literotica, an external adult-content website.</p>
-      <p>Visit our shared <a href="https://www.literotica.com/authors/MarlaAlVutha/works/stories" target="_blank" rel="noopener noreferrer">MarlaAlVutha Literotica profile (18+)</a> to see all our published stories.</p>
+      <p>These stories contain sexually explicit material intended for adults only.</p>
     </aside>
 
-    <section class="contest" aria-label="Aldaria Halloween story contest">
-      <a class="contest-poster" href="https://www.literotica.com/authors/MarlaAlVutha/works/stories" target="_blank" rel="noopener noreferrer" aria-label="Visit our shared Literotica profile (18+, sexually explicit content)">
-        <img src="halloween26.png" alt="This Halloween, Enter Aldaria. Two stories, two writers, one world. Literotica Halloween Story Contest." loading="lazy">
-      </a>
-      <p class="contest-hint">Click the poster to visit our Literotica profile • 18+ adult content</p>
-      <h2>The Aldaria Halloween Showdown</h2>
-      <p><strong>Two stories. Two writers. One world.</strong></p>
-      <p>Marla and Magnes have taken their rivalry beyond the pages of Aldaria! Behind the characters are two real-life writers, Brenda and Jim Varian, each with a story entered in Literotica’s Halloween Story Contest.</p>
-      <p><strong>The challenge?</strong> Whose story will earn the higher reader rating? Will Marla’s <em>The Rite of Returning</em> claim victory, or will Magnes triumph with <em>The Warlock Affair</em>?</p>
-      <p class="contest-date">We’ll reveal the winner of our friendly competition on November 1st!</p>
-      <p>We’ll also share where each story placed in the official Halloween contest once those results are published.</p>
-    </section>
-
-    <section class="story-grid">
-
-      <!-- THE RITE OF RETURNING -->
+    <section class="story-grid" aria-label="Aldarian story library">
       <article class="story">
-
-        <div class="cover-frame">
-          <a href="https://www.literotica.com/s/the-rite-of-returning" target="_blank" rel="noopener noreferrer" aria-label="Read The Rite of Returning on Literotica (18+, explicit content)">
-            <img src="rite-of-returning.png" alt="The Rite of Returning">
-          </a>
-        </div>
-        <p class="read-hint">Click the cover to read on Literotica • 18+</p>
-
         <h2>The Rite of Returning</h2>
-
-        <div class="story-type">
-          A World of Aldaria Story
-        </div>
-
-        <p class="story-text">
-          When necromancer Marla al-Vutha arrives in the village of Millbrook to perform the ancient Rite of Returning, she expects a peaceful ceremony honoring the dead. Instead, she finds a desecrated cemetery, restless spirits, a murderous Harvest Guardian, and an alarming number of homicidal vegetables. With Magnes at her side, Marla must restore the boundary between life and death before the sacred ceremony can begin. A wickedly funny tale of magic, mayhem, remembrance, and the passionate affirmation that life goes on.
-        </p>
-
-        <div class="extras">
-
-          <h3>From the Bestiary</h3>
-
-          <a
-            class="button"
-            href="rite-of-returning-gravefield-guardian.pdf"
-            target="_blank">
-            Gravefield Guardian
-          </a>
-
-          <a
-            class="button"
-            href="rite-of-returning-sinister-squashling.pdf"
-            target="_blank">
-            Sinister Squashling
-          </a>
-
-        </div>
-
+        <a class="cover-frame" href="rite-of-returning.html" aria-label="Explore The Rite of Returning">
+          <img src="rite-of-returning.png" alt="The Rite of Returning cover" onerror="this.hidden=true; this.style.display='none'; this.nextElementSibling.hidden=false; this.nextElementSibling.style.display='grid';">
+          <span class="cover-placeholder" hidden style="display:none">The Rite of Returning</span>
+        </a>
+        <a class="button" href="rite-of-returning.html" aria-label="Explore The Rite of Returning">Explore Story</a>
       </article>
-
-
-      <!-- THE WARLOCK AFFAIR -->
       <article class="story">
-
-        <div class="cover-frame">
-          <a href="https://www.literotica.com/s/the-warlock-affair" target="_blank" rel="noopener noreferrer" aria-label="Read The Warlock Affair on Literotica (18+, explicit content)">
-            <img src="warlock-affair.png" alt="The Warlock Affair">
-          </a>
-        </div>
-        <p class="read-hint">Click the cover to read on Literotica • 18+</p>
-
         <h2>The Warlock Affair</h2>
-
-        <div class="story-type">
-          A Tale from the World of Aldaria
-        </div>
-
-        <p class="story-text">
-          What should have been a straightforward job retrieving a magical artifact turns into something far more complicated when Magnes Magnessun discovers a dead warlock and a very much alive succubus. Bound by powerful magic and desperate for freedom, the beautiful Meridiana presents Magnes with a temptation he never anticipated. Filled with dangerous magic, sharp wit, unexpected connections, and plenty of heat, <em>The Warlock Affair</em> proves that sometimes the greatest adventure isn't the one you were hired for.
-        </p>
-
-        <div class="extras">
-
-          <h3>From the Bestiary</h3>
-
-          <a
-            class="button"
-            href="warlock-affair-hellforged-sentinel.pdf"
-            target="_blank">
-            Hellforged Sentinel
-          </a>
-
-          <a
-            class="button"
-            href="warlock-affair-meridiana.pdf"
-            target="_blank">
-            Meridiana “Meri”
-          </a>
-
-        </div>
-
+        <a class="cover-frame" href="warlock-affair.html" aria-label="Explore The Warlock Affair">
+          <img src="warlock-affair.png" alt="The Warlock Affair cover" onerror="this.hidden=true; this.style.display='none'; this.nextElementSibling.hidden=false; this.nextElementSibling.style.display='grid';">
+          <span class="cover-placeholder" hidden style="display:none">The Warlock Affair</span>
+        </a>
+        <a class="button" href="warlock-affair.html" aria-label="Explore The Warlock Affair">Explore Story</a>
       </article>
-
+      <article class="story">
+        <h2>Bound by Choice</h2>
+        <a class="cover-frame" href="bound-by-choice.html" aria-label="Explore Bound by Choice">
+          <img src="bound-by-choice.png" alt="Bound by Choice cover" onerror="this.hidden=true; this.style.display='none'; this.nextElementSibling.hidden=false; this.nextElementSibling.style.display='grid';">
+          <span class="cover-placeholder" hidden style="display:none">Bound by Choice</span>
+        </a>
+        <a class="button" href="bound-by-choice.html" aria-label="Explore Bound by Choice">Explore Story</a>
+      </article>
     </section>
 
     <footer>
