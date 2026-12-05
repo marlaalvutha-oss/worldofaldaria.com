@@ -194,6 +194,10 @@
     .button:hover { color:white; border-color:#58bce8; box-shadow:0 0 15px rgba(57,166,219,.3); }
     .muted { color:#b8b1a2; font-style:italic; }
     footer { text-align:center; margin-top:50px; color:#867b67; letter-spacing:2px; font-size:12px; }
+    .dm-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:24px; align-items:start; }
+    .dm-preview { display:block; width:100%; height:auto; border:1px solid #c9a44d; padding:4px; }
+    .dm-preview:hover { border-color:#58bce8; box-shadow:0 0 15px rgba(57,166,219,.3); }
+    @media(max-width:700px){ .dm-grid { grid-template-columns:1fr; } }
     @media(max-width:700px){ .hero{grid-template-columns:1fr;} nav{gap:14px;letter-spacing:2px;} h1{letter-spacing:3px;} .panel{padding:18px;} }
   </style>
 </head>
@@ -225,11 +229,23 @@
     <div class="divider"></div>
 
     <h1>The Rite of Returning</h1>
-    <p class="intro">By Brenda Varian · A Tale from the World of Aldaria</p>
+    <p class="intro">By Basil and Brenda Varian · A Tale from the World of Aldaria</p>
     <aside class="notice"><strong>18+ | Adult Content</strong><p>This story contains sexually explicit material and mature themes intended for adults only.</p></aside>
-    <section class="panel hero"><img class="cover" src="rite-of-returning.png" alt="The Rite of Returning cover artwork"><div><h2>About the Story</h2><p>When necromancer Marla al-Vutha arrives in the village of Millbrook to perform the ancient Rite of Returning, she expects a peaceful ceremony honoring the dead. Instead, she finds a desecrated cemetery, restless spirits, a murderous Harvest Guardian, and an alarming number of homicidal vegetables. With Magnes at her side, Marla must restore the boundary between life and death before the sacred ceremony can begin. A wickedly funny tale of magic, mayhem, remembrance, and the passionate affirmation that life goes on.</p><h2>Read the Story</h2><p class="muted">Free PDF download coming soon.</p></div></section>
+    <section class="panel hero"><img class="cover" src="rite-of-returning.png" alt="The Rite of Returning cover artwork"><div><h2>About the Story</h2><p>When necromancer Marla al-Vutha arrives in the village of Millbrook to perform the ancient Rite of Returning, she expects a peaceful ceremony honoring the dead. Instead, she finds a desecrated cemetery, restless spirits, a murderous Harvest Guardian, and an alarming number of homicidal vegetables. With Magnes at her side, Marla must restore the boundary between life and death before the sacred ceremony can begin. A wickedly funny tale of magic, mayhem, remembrance, and the passionate affirmation that life goes on.</p><h2>Read the Story</h2><a class="button" href="the-rite-of-returning-story.pdf" target="_blank" rel="noopener noreferrer">Read the Story · Free PDF</a></div></section>
     <section class="panel"><h2>Artwork Gallery</h2><p class="muted">Additional artwork coming soon.</p></section>
-    <section class="panel"><h2>Behind the DM Screen</h2><a class="button" href="rite-of-returning-gravefield-guardian.pdf" target="_blank" rel="noopener noreferrer">Gravefield Guardian · PDF</a><a class="button" href="rite-of-returning-sinister-squashling.pdf" target="_blank" rel="noopener noreferrer">Sinister Squashling · PDF</a></section>
+    <section class="panel">
+      <h2>Behind the DM Screen</h2>
+      <div class="dm-grid">
+        <div>
+          <a href="rite-of-returning-gravefield-guardian.pdf" target="_blank" rel="noopener noreferrer"><img class="dm-preview" src="rite-of-returning-gravefield-guardian.png" alt="Gravefield Guardian PDF preview" loading="lazy"></a>
+          <a class="button" href="rite-of-returning-gravefield-guardian.pdf" target="_blank" rel="noopener noreferrer">Gravefield Guardian · PDF</a>
+        </div>
+        <div>
+          <a href="rite-of-returning-sinister-squashling.pdf" target="_blank" rel="noopener noreferrer"><img class="dm-preview" src="rite-of-returning-sinister-squashling.png" alt="Sinister Squashling PDF preview" loading="lazy"></a>
+          <a class="button" href="rite-of-returning-sinister-squashling.pdf" target="_blank" rel="noopener noreferrer">Sinister Squashling · PDF</a>
+        </div>
+      </div>
+    </section>
     <section class="panel"><a class="button" href="stories.html">Return to the Story Library</a></section>
     <footer>
       WORLD OF ALDARIA
