@@ -194,6 +194,10 @@
     .button:hover { color:white; border-color:#58bce8; box-shadow:0 0 15px rgba(57,166,219,.3); }
     .muted { color:#b8b1a2; font-style:italic; }
     footer { text-align:center; margin-top:50px; color:#867b67; letter-spacing:2px; font-size:12px; }
+    .dm-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:24px; align-items:start; }
+    .dm-preview { display:block; width:100%; height:auto; border:1px solid #c9a44d; padding:4px; }
+    .dm-preview:hover { border-color:#58bce8; box-shadow:0 0 15px rgba(57,166,219,.3); }
+    @media(max-width:700px){ .dm-grid { grid-template-columns:1fr; } }
     @media(max-width:700px){ .hero{grid-template-columns:1fr;} nav{gap:14px;letter-spacing:2px;} h1{letter-spacing:3px;} .panel{padding:18px;} }
   </style>
 </head>
@@ -225,11 +229,23 @@
     <div class="divider"></div>
 
     <h1>The Warlock Affair</h1>
-    <p class="intro">By Basil “Jim” Varian · A Tale from the World of Aldaria</p>
+    <p class="intro">By Basil and Brenda Varian · A Tale from the World of Aldaria</p>
     <aside class="notice"><strong>18+ | Adult Content</strong><p>This story contains sexually explicit material and mature themes intended for adults only.</p></aside>
-    <section class="panel hero"><img class="cover" src="warlock-affair.png" alt="The Warlock Affair cover artwork"><div><h2>About the Story</h2><p>What should have been a straightforward job retrieving a magical artifact turns into something far more complicated when Magnes Magnessun discovers a dead warlock and a very much alive succubus. Bound by powerful magic and desperate for freedom, the beautiful Meridiana presents Magnes with a temptation he never anticipated. Filled with dangerous magic, sharp wit, unexpected connections, and plenty of heat, <em>The Warlock Affair</em> proves that sometimes the greatest adventure isn't the one you were hired for.</p><h2>Read the Story</h2><p class="muted">Free PDF download coming soon.</p></div></section>
+    <section class="panel hero"><img class="cover" src="warlock-affair.png" alt="The Warlock Affair cover artwork"><div><h2>About the Story</h2><p>What should have been a straightforward job retrieving a magical artifact turns into something far more complicated when Magnes Magnessun discovers a dead warlock and a very much alive succubus. Bound by powerful magic and desperate for freedom, the beautiful Meridiana presents Magnes with a temptation he never anticipated. Filled with dangerous magic, sharp wit, unexpected connections, and plenty of heat, <em>The Warlock Affair</em> proves that sometimes the greatest adventure isn't the one you were hired for.</p><h2>Read the Story</h2><a class="button" href="the_warlock_affair_story.pdf" target="_blank" rel="noopener noreferrer">Read the Story · Free PDF</a></div></section>
     <section class="panel"><h2>Artwork Gallery</h2><p class="muted">Additional artwork coming soon.</p></section>
-    <section class="panel"><h2>Behind the DM Screen</h2><a class="button" href="warlock-affair-hellforged-sentinel.pdf" target="_blank" rel="noopener noreferrer">Hellforged Sentinel · PDF</a><a class="button" href="warlock-affair-meridiana.pdf" target="_blank" rel="noopener noreferrer">Meridiana “Meri” · PDF</a></section>
+    <section class="panel">
+      <h2>Behind the DM Screen</h2>
+      <div class="dm-grid">
+        <div>
+          <a href="warlock-affair-hellforged-sentinel.pdf" target="_blank" rel="noopener noreferrer"><img class="dm-preview" src="warlock-affair-hellforged-sentinel.png" alt="Hellforged Sentinel PDF preview" loading="lazy"></a>
+          <a class="button" href="warlock-affair-hellforged-sentinel.pdf" target="_blank" rel="noopener noreferrer">Hellforged Sentinel · PDF</a>
+        </div>
+        <div>
+          <a href="warlock-affair-meridiana.pdf" target="_blank" rel="noopener noreferrer"><img class="dm-preview" src="warlock-affair-meridiana.png" alt="Meridiana “Meri” PDF preview" loading="lazy"></a>
+          <a class="button" href="warlock-affair-meridiana.pdf" target="_blank" rel="noopener noreferrer">Meridiana “Meri” · PDF</a>
+        </div>
+      </div>
+    </section>
     <section class="panel"><a class="button" href="bound-by-choice.html" target="_blank" rel="noopener noreferrer">Next in the series: Bound by Choice</a><a class="button" href="stories.html">Return to the Story Library</a></section>
     <footer>
       WORLD OF ALDARIA
