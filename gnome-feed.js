@@ -4,12 +4,12 @@
 window.gnomeData = {
   members: {
     anya: {name:'Anya Pendragon',role:'Administrator',image:'anya-pfp.png'},
-    galen: {name:'Sir Galen Knight',role:'Moderator',image:'galen-pfp.webp'},
-    magnes: {name:'Magnes Magnessun',role:'Member',image:'magnes-pfp.webp'},
-    marla: {name:'Marla Al-Vutha',role:'Member',image:'marla-pfp.webp'},
-    munthrex: {name:'Munthrex',role:'Member',image:'munthrex-pfp.webp'},
-    tally: {name:'Thalia “Tally” Wayland',role:'Member',image:'tally-pfp.webp'},
-    spud: {name:'Grandpa Spud',role:'Member',image:'spud-pfp.webp'}
+    galen: {name:'Sir Galen Knight',role:'Moderator',image:'galen-pfp.png'},
+    magnes: {name:'Magnes Magnessun',role:'Member',image:'magnes-pfp.png'},
+    marla: {name:'Marla Al-Vutha',role:'Member',image:'marla-pfp.png'},
+    munthrex: {name:'Munthrex',role:'Member',image:'munthrex-pfp.png'},
+    tally: {name:'Thalia “Tally” Wayland',role:'Member',image:'tally-pfp.png'},
+    spud: {name:'Grandpa Spud',role:'Member',image:'spud-pfp.png'}
   },
   posts: [
     {author:'anya',pinned:true,date:'2026-12-05T19:00:00',label:'Group announcement',text:'Welcome to the Gnome-net Chronicles! A little corner of Aldaria for sharing adventures, memories and questionable decisions.',comments:[{author:'galen',text:'I trust there will be some rules.'},{author:'anya',text:'Of course.'},{author:'magnes',text:'This should be entertaining.'}]},
