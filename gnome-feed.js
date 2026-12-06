@@ -12,6 +12,7 @@ window.gnomeData = {
     spud: {name:'Grandpa Spud',role:'Member',image:'spud-pfp.png'}
   },
   posts: [
+    {"author": "munthrex", "date": "2026-12-05T21:05:00", "label": "Shared a memory", "text": "I came across this little treasure while sorting through some old belongings. Anya, age six. She was particularly fond of that dagger.", "media": [{"type": "image", "src": "anya-age-six.png", "alt": "Six-year-old Anya with Diya"}], "comments": [{"author": "anya", "text": "DIYA! DELETE THAT!"}, {"author": "magnes", "text": "Oh, this is magnificent."}, {"author": "galen", "text": "You were quite adorable."}, {"author": "anya", "text": "GALEN! NOT HELPING!"}, {"author": "marla", "text": "I particularly approve of the dagger."}, {"author": "tally", "text": "Are there more pictures?"}, {"author": "munthrex", "text": "Several albums, actually."}, {"author": "anya", "text": "I am shutting down this group."}]},
     {author:'anya',pinned:true,date:'2026-12-05T19:00:00',label:'Group announcement',text:'Welcome to the Gnome-net Chronicles! A little corner of Aldaria for sharing adventures, memories and questionable decisions.',comments:[{author:'galen',text:'I trust there will be some rules.'},{author:'anya',text:'Of course.'},{author:'magnes',text:'This should be entertaining.'}]},
     {type:'announcement',date:'2026-12-05T18:59:00',text:'Anya Pendragon created the group.'}
   ]
